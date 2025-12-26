@@ -1,0 +1,28 @@
+mtg-nm/
+│
+├── index.html                   # Hovedside
+├── main-event.html              # Detaljert informasjon om hovedturneringen
+├── side-events.html             # Informasjon om alle side-events
+├── vendors.html                 # Oversikt over alle utstillere
+├── bye-tournaments.html         # Kalender og informasjon om bye-turneringer
+├── practical-info.html          # Praktisk informasjon
+│
+├── assets/                      # Mappe for alle statiske ressurser
+│   ├── css/
+│   │   ├── styles.css           # Hovedstilark
+│   │   └── normalize.css        # For å normalisere stilsetting på tvers av nettlesere
+│   │
+│   ├── js/
+│   │   ├── main.js              # Generell JavaScript for alle sider
+│   │   ├── countdown.js         # Spesifikk JS for nedtelling
+│   │   └── schedule.js          # JS for tidsplan-visning
+│   │
+│   ├── images/
+│   │   ├── logomtgnm.png        # Logo
+│   │   ├── backgrounds/         # Bakgrunnsbilder
+│   │   ├── vendors/             # Logoer for utstillere
+│   │   └── icons/               # Ikoner (om nødvendig)
+│   │
+│   └── fonts/                   # Eventuelle web fonts (om nødvendig)
+│
+└── README.md                    # Prosjektbeskrivelse og dokumentasjon

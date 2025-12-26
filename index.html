@@ -3,140 +3,330 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Norgesmesterskapet i Magic: The Gathering 2025</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/components.css">
+    <title>Magic: The Gathering Norgesmesterskap 2026</title>
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
+    <header class="header">
         <div class="container">
-            <div class="navbar-brand">
-                <a href="index.html" class="logo-link">
-                    <span class="logo-text">NM Magic 2025</span>
-                </a>
+            <div class="logo-container">
+                <img src="assets/images/logomtgnm.png" alt="MTG NM Logo" class="logo-image">
+                <h1 class="logo">Magic: The Gathering<br>Norgesmesterskap</h1>
             </div>
-            <button class="navbar-toggle" id="navbarToggle">☰</button>
-            <ul class="navbar-menu" id="navbarMenu">
-                <li><a href="index.html" class="nav-link active">Hjem</a></li>
-                <li><a href="pages/main-event.html" class="nav-link">Main Event</a></li>
-                <li><a href="pages/side-events.html" class="nav-link">Side Events</a></li>
-                <li><a href="pages/bye-tournaments.html" class="nav-link">Bye-Turneringer</a></li>
-                <li><a href="pages/vendors.html" class="nav-link">Vendors</a></li>
-                <li><a href="pages/praktisk.html" class="nav-link">Praktisk Info</a></li>
-                <li><a href="https://discord.com/invite/7UtayJsGBB" target="_blank" class="nav-link discord-link">Discord</a></li>
+            <div class="year">2026</div>
+            <div class="event-date">12.-14. Juni 2026, Oslo Spektrum</div>
+            
+            <div class="countdown">
+                <p>Nedtelling til NM:</p>
+                <div class="countdown-timer" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-days">172</span>
+                        <span class="countdown-label">Dager</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-hours">4</span>
+                        <span class="countdown-label">Timer</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-minutes">23</span>
+                        <span class="countdown-label">Minutter</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-seconds">11</span>
+                        <span class="countdown-label">Sekunder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logomtgnm.png" alt="MTG NM">
+                <span class="nav-logo-text">MTG NM 2026</span>
+            </div>
+            <button class="mobile-nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Hjem</a></li>
+                <li><a href="main-event.html">Hovedturnering</a></li>
+                <li><a href="side-events.html">Side-Events</a></li>
+                <li><a href="vendors.html">Utstillere</a></li>
+                <li><a href="bye-tournaments.html">Bye-Turneringer</a></li>
+                <li><a href="practical-info.html">Praktisk Info</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Header -->
-    <header class="header">
+    <section class="hero-section">
         <div class="container">
-            <div class="logo-container">
-                <img src="logo.png" alt="NM i Magic Logo" class="logo-image">
-                <h1 class="logo">Norgesmesterskapet i Magic The Gathering</h1>
+            <div class="hero-content">
+                <h2 class="hero-title">Norges største Magic: The Gathering turnering</h2>
+                <p class="hero-description">
+                    Bli med på tre dager fylt med konkurranser, side-events, trading og Magic-moro!
+                    NM 2026 vil by på spennende turneringer for spillere på alle nivåer.
+                </p>
+                <a href="main-event.html" class="hero-cta">Les mer om hovedturneringen</a>
             </div>
-            <div class="year">2025</div>
         </div>
-    </header>
+    </section>
 
-    <!-- Countdown Section -->
-    <section class="countdown-section">
+    <section class="section-padding">
         <div class="container">
-            <h2 class="countdown-title">Nedtelling til NM</h2>
-            <div class="countdown" id="countdown">
-                <div class="countdown-item">
-                    <div class="countdown-value" id="days">0</div>
-                    <div class="countdown-label">Dager</div>
+            <div class="event-highlights">
+                <div class="highlight-card main-event">
+                    <i class="fas fa-trophy highlight-icon"></i>
+                    <h3 class="highlight-title">NM Hovedturnering</h3>
+                    <p class="highlight-description">
+                        Kjemp om tittelen som Norges beste Magic-spiller i 2026 i vårt flaggskip-arrangement.
+                        Standard-format med en total premiepott på over 100 000 kr.
+                    </p>
+                    <a href="main-event.html" class="highlight-link">
+                        Se detaljer <i class="fas fa-arrow-right"></i>
+                    </a>
                 </div>
-                <div class="countdown-item">
-                    <div class="countdown-value" id="hours">0</div>
-                    <div class="countdown-label">Timer</div>
+                <div class="highlight-card">
+                    <i class="fas fa-calendar-alt highlight-icon"></i>
+                    <h3 class="highlight-title">Side-Events</h3>
+                    <p class="highlight-description">
+                        Noe for enhver smak! Commander, Draft, Sealed, Pioneer og mye mer kjøres gjennom hele helgen.
+                        Drop-in eller registrer deg på forhånd.
+                    </p>
+                    <a href="side-events.html" class="highlight-link">
+                        Utforsk events <i class="fas fa-arrow-right"></i>
+                    </a>
                 </div>
-                <div class="countdown-item">
-                    <div class="countdown-value" id="minutes">0</div>
-                    <div class="countdown-label">Minutter</div>
-                </div>
-                <div class="countdown-item">
-                    <div class="countdown-value" id="seconds">0</div>
-                    <div class="countdown-label">Sekunder</div>
+                <div class="highlight-card">
+                    <i class="fas fa-store highlight-icon"></i>
+                    <h3 class="highlight-title">Kjøp, Selg & Bytt</h3>
+                    <p class="highlight-description">
+                        Møt våre mange utstillere som tilbyr alt fra enkeltkorter til dekker, tilbehør og samleobjekter. 
+                        Perfekt mulighet til å komplettere din samling!
+                    </p>
+                    <a href="vendors.html" class="highlight-link">
+                        Se utstillere <i class="fas fa-arrow-right"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="main-content">
+    <section class="section-padding bg-darker">
         <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Høydepunkter fra programmet</h2>
+                <p class="section-description">
+                    Et utvalg av spennende arrangementer og aktiviteter du kan oppleve under MTG NM 2026
+                </p>
+            </div>
             
-            <!-- Event Information -->
-            <section class="event-info-section">
-                <div class="event-info-card">
-                    <h3>📍 Tid og Sted</h3>
-                    <div class="info-grid">
-                        <div class="info-item">
-                            <p class="info-label">Dato</p>
-                            <p class="info-value">8-10 August 2025</p>
+            <div class="events-grid">
+                <div class="event-card">
+                    <span class="event-type">Hovedturnering</span>
+                    <h3 class="event-title">NM 2026 Standard</h3>
+                    <p class="event-description">
+                        Den offisielle Norgesmesterskapet i Standard-format. 
+                        Dag 1 (lørdag): Sveitsisk 8 runder. Dag 2 (søndag): Top 8 eliminasjon.
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> 13.-14. juni</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> Start: 10:00</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> 600 kr</div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <span class="event-type">Side Event</span>
+                    <h3 class="event-title">Commander Royale</h3>
+                    <p class="event-description">
+                        En heldag med Commander-spilling i sosialt og avslappet miljø, 
+                        med premiering basert på achievement-kort og spiller-avstemning.
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> 12. juni</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> Start: 12:00</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> 350 kr</div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <span class="event-type">Kvalifisering</span>
+                    <h3 class="event-title">Last Chance Qualifier</h3>
+                    <p class="event-description">
+                        Siste sjanse til å kvalifisere seg for hovedturneringen. 
+                        Top 4 spillere får direkte adgang til Norgesmesterskapet.
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> 12. juni</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> Start: 10:00</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> 350 kr</div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <span class="event-type">Side Event</span>
+                    <h3 class="event-title">Mystery Booster Draft</h3>
+                    <p class="event-description">
+                        Opplev spenningen ved å drafte med Mystery Boosters, 
+                        med over 1800 kort fra Magic's historie - og noen overraskelser!
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> Hele helgen</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> Flere starter</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> 300 kr</div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <span class="event-type">Spesial</span>
+                    <h3 class="event-title">Artistsignering</h3>
+                    <p class="event-description">
+                        Møt kjente MTG-artister som signerer kort, lager custom alters 
+                        og snakker om kunstnerprosessen bak kortillustrasjonene.
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> 13. juni</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> 13:00-15:00</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> Gratis</div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <span class="event-type">Side Event</span>
+                    <h3 class="event-title">Pioneer Championship</h3>
+                    <p class="event-description">
+                        En enestående mulighet til å vise dine ferdigheter i Pioneer-formatet 
+                        med flotte premier til topp-plasseringene.
+                    </p>
+                    <div class="event-details">
+                        <div class="event-detail"><i class="far fa-calendar"></i> 14. juni</div>
+                        <div class="event-detail"><i class="far fa-clock"></i> Start: 11:00</div>
+                        <div class="event-detail"><i class="fas fa-ticket-alt"></i> 400 kr</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="side-events.html" class="btn btn-outline">Se alle events</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Lokasjon</h2>
+                <p class="section-description">
+                    MTG NM 2026 arrangeres i Oslo Spektrum, perfekt beliggende i Oslo sentrum med god tilgjengelighet.
+                </p>
+            </div>
+
+            <div class="location-info">
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2000.1519013906752!2d10.75313987686221!3d59.91300117082275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46416e61f267f039%3A0x7f5650a30bdf1d6c!2sOslo%20Spektrum!5e0!3m2!1sen!2sno!4v1698245168233!5m2!1sen!2sno" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="location-details">
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Sonja Henies plass 2, 0185 Oslo</p>
                         </div>
-                        <div class="info-item">
-                            <p class="info-label">Sted</p>
-                            <p class="info-value">Pilestredet 52<br>Studenthuset, OsloMet</p>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-subway"></i>
+                        <div>
+                            <h4>Kollektivtransport</h4>
+                            <p>5 min gange fra Oslo S og Jernbanetorget T-banestasjon</p>
                         </div>
-                        <div class="info-item">
-                            <p class="info-label">Beliggenhet</p>
-                            <p class="info-value">10 min fra Slottet</p>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-car"></i>
+                        <div>
+                            <h4>Parkering</h4>
+                            <p>Oslo Spektrum Parkering og flere parkeringshus i nærheten</p>
                         </div>
                     </div>
                 </div>
-            </section>
-
-            <!-- Quick Links to Events -->
-            <section class="quick-events">
-                <h2>Programmer</h2>
-                <div class="events-grid">
-                    <a href="pages/main-event.html" class="quick-event-card main-event">
-                        <h3>🏆 Main Event</h3>
-                        <p>Norgesmesterskapet i Standard</p>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="pages/side-events.html" class="quick-event-card side-events">
-                        <h3>⚔️ Side Events</h3>
-                        <p>Draft, chaos draft og mer</p>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="pages/bye-tournaments.html" class="quick-event-card bye-tournaments">
-                        <h3>🎯 Bye-Turneringer</h3>
-                        <p>Siste sjanse til bye</p>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="pages/vendors.html" class="quick-event-card vendors">
-                        <h3>🛍️ Vendors</h3>
-                        <p>Kort, kunst og merchandise</p>
-                        <span class="arrow">→</span>
-                    </a>
-                </div>
-            </section>
-
+            </div>
         </div>
-    </main>
+    </section>
 
-    <!-- Footer -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Klar for MTG NM 2026?</h2>
+            <p class="cta-description">
+                Registreringen er nå åpen! Sikre deg plass til hovedturneringen og de mest populære side-events.
+            </p>
+            <a href="#" class="cta-button">Registrer deg nå</a>
+        </div>
+    </section>
+
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">Norgesmesterskapet i Magic: The Gathering 2025</div>
-                <div>Pilestredet 52 - Studenthuset, OsloMet • 8-10 august 2025</div>
-                <div class="footer-links">
-                    <a href="https://discord.com/invite/7UtayJsGBB" target="_blank">Discord</a>
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="assets/images/logomtgnm.png" alt="MTG NM Logo" class="footer-logo-image">
+                        <span class="footer-logo-text">MTG NM 2026</span>
+                    </div>
+                    <p class="footer-description">
+                        Norges største Magic: The Gathering turnering, arrangert av Wizards Play Network og lokale butikker.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitch"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Navigasjon</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Hjem</a></li>
+                        <li><a href="main-event.html">Hovedturnering</a></li>
+                        <li><a href="side-events.html">Side-Events</a></li>
+                        <li><a href="vendors.html">Utstillere</a></li>
+                        <li><a href="bye-tournaments.html">Bye-Turneringer</a></li>
+                        <li><a href="practical-info.html">Praktisk Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Kontakt</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> mtgnm2026@wizards.no</li>
+                        <li><i class="fas fa-phone"></i> +47 22 12 34 56</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Oslo Spektrum, Sonja Henies plass 2</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Nyhetsbrev</h3>
+                    <p class="footer-newsletter-desc">Motta oppdateringer om turneringer, bye-kvalifikasjoner og mer!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Din e-post" required>
+                        <button type="submit">Abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2025-2026 Magic: The Gathering Norgesmesterskap. Alle rettigheter reservert.
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Personvern</a>
+                    <a href="#">Vilkår</a>
+                    <a href="#">Cookies</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script src="js/utils.js"></script>
-    <script src="js/countdown.js"></script>
-    <script src="js/navigation.js"></script>
-    <script src="js/main.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/countdown.js"></script>
 </body>
 </html>
